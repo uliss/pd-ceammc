@@ -63,6 +63,9 @@ struct m_clear_args {
             // number of matched items
             return take_count;
         }
+        operator bool() const {
+            return _count > 0;
+        }
         static const char* arg_from_info() {
             return "FROM (first element), int";
         }
@@ -109,6 +112,9 @@ struct m_clear_args {
     };
     struct prop_flush_t {
         int _count {0};
+        operator bool() const {
+            return _count > 0;
+        }
         static const char* info() {
             return "@flush (output buffer)";
         }
@@ -313,6 +319,9 @@ struct m_fill_args {
             // number of matched items
             return take_count;
         }
+        operator bool() const {
+            return _count > 0;
+        }
         static const char* arg_from_info() {
             return "FROM (first element), int";
         }
@@ -359,6 +368,9 @@ struct m_fill_args {
     };
     struct prop_flush_t {
         int _count {0};
+        operator bool() const {
+            return _count > 0;
+        }
         static const char* info() {
             return "@flush (output buffer)";
         }
@@ -619,6 +631,9 @@ struct m_grayscale_args {
             // number of matched items
             return take_count;
         }
+        operator bool() const {
+            return _count > 0;
+        }
         static const char* arg_from_info() {
             return "FROM (first element), int";
         }
@@ -665,6 +680,9 @@ struct m_grayscale_args {
     };
     struct prop_flush_t {
         int _count {0};
+        operator bool() const {
+            return _count > 0;
+        }
         static const char* info() {
             return "@flush (output buffer)";
         }
@@ -868,6 +886,9 @@ struct m_invert_args {
             // number of matched items
             return take_count;
         }
+        operator bool() const {
+            return _count > 0;
+        }
         static const char* arg_from_info() {
             return "FROM (first element), int";
         }
@@ -914,6 +935,9 @@ struct m_invert_args {
     };
     struct prop_flush_t {
         int _count {0};
+        operator bool() const {
+            return _count > 0;
+        }
         static const char* info() {
             return "@flush (output buffer)";
         }
@@ -1074,6 +1098,9 @@ struct m_set_args {
     // types
     struct prop_flush_t {
         int _count {0};
+        operator bool() const {
+            return _count > 0;
+        }
         static const char* info() {
             return "@flush (output buffer)";
         }
@@ -1339,6 +1366,9 @@ struct m_shift_args {
             // number of matched items
             return take_count;
         }
+        operator bool() const {
+            return _count > 0;
+        }
         static const char* arg_from_info() {
             return "FROM (first element), int";
         }
@@ -1385,6 +1415,9 @@ struct m_shift_args {
     };
     struct prop_flush_t {
         int _count {0};
+        operator bool() const {
+            return _count > 0;
+        }
         static const char* info() {
             return "@flush (output buffer)";
         }
@@ -1624,6 +1657,9 @@ struct m_darken_args {
             // number of matched items
             return take_count;
         }
+        operator bool() const {
+            return _count > 0;
+        }
         static const char* arg_from_info() {
             return "FROM (first element), int";
         }
@@ -1670,6 +1706,9 @@ struct m_darken_args {
     };
     struct prop_flush_t {
         int _count {0};
+        operator bool() const {
+            return _count > 0;
+        }
         static const char* info() {
             return "@flush (output buffer)";
         }
