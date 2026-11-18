@@ -37,6 +37,7 @@ option(WITH_TTS_RHVOICE  "Build with RHVoice TTS support" OFF)
 option(WITH_VEROVIO  "Build with Verovio music notation render" ON)
 option(WITH_VLC      "Build with VLC remote protocol support" ON)
 option(WITH_WEBSOCKET  "Build with websocket client support" ON)
+option(WITH_WEBDAV_SERVER_APP "Build with webdav server app" OFF)
 option(WITH_WLED  "Build with wled support" ON)
 option(WITH_ZEROCONF "Build with MDNS-SD (zeroconf) support" ON)
 

@@ -1,0 +1,14 @@
+[package]
+name = "ceam-webdav"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dav-server = "0.12.0"
+env_logger = "0.11.11"
+hyper = { version = "1.12.0", features = ["http1", "server"] }
+hyper-util = { version = "0.1.21", features = ["tokio"] }
+local-ip-address = "0.6.13"
+log = "0.4.35"
+quirt = "1.0.3"
+tokio = { version = "1.54.1", features = ["macros", "net", "rt-multi-thread"] }

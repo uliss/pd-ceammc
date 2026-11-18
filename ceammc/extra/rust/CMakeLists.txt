@@ -22,6 +22,24 @@ if(Rust_FOUND)
                   WORLD_EXECUTE)
     # ##########################################################################
 
+    # ceam-webdav server for rpi
+    # ##########################################################################
+    if(WITH_WEBDAV_SERVER_APP)
+      corrosion_import_crate(MANIFEST_PATH apps/webdav/Cargo.toml FLAGS
+                             ${CARGO_FLAGS})
+
+      # install only on linux
+      if(UNIX AND NOT APPLE)
+        install(
+          FILES $<TARGET_FILE:ceam-webdav>
+          DESTINATION ${ceam_util_install_dir}
+          PERMISSIONS OWNER_READ OWNER_EXECUTE GROUP_READ GROUP_EXECUTE
+                      WORLD_READ WORLD_EXECUTE)
+      endif()
+    endif()
+    # ##########################################################################
+
+
     # ceam-util executable
     # ##########################################################################
     if(UNIX)
